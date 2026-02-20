@@ -1,0 +1,343 @@
+
+.danceDetailsPage {
+  background-color: #faf7f2;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+  padding: 30px 0px;
+}
+
+
+.topBorder,
+.bottomBorder {
+  height: 10px;
+  background: linear-gradient(90deg, #8b1538, #d4af37, #8b1538, #d4af37);
+}
+
+
+.detailsHero {
+  position: relative;
+  height: 65vh;
+  overflow: hidden;
+}
+
+.detailsHero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(74, 21, 21, 0.85),
+    rgba(107, 40, 40, 0.75)
+  );
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 60px;
+  text-align: center;
+}
+
+.heroOverlay h1 {
+  font-family: Georgia, serif;
+  font-size: 3.5rem;
+  color: white;
+  letter-spacing: 1px;
+}
+
+
+.favoriteBtn {
+  position: absolute;
+  bottom: 20px;
+  right: 30px;
+  background: linear-gradient(
+    to bottom,
+    rgba(74, 21, 21, 0.85),
+    rgba(107, 40, 40, 0.75)
+  );
+  color: white;
+  border: 2px solid var(--gold-muted);
+  padding: 10px 20px;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.favoriteBtn:hover {
+  background-color: #6b0e2a;
+  transform: scale(1.05);
+}
+
+
+
+.detailsContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 80px 20px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 40px;
+}
+
+
+.detailsCard {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.detailsCard h2 {
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #d4af37;
+  padding-bottom: 10px;
+  margin-bottom: 25px;
+  color: #730202;
+  text-align: left;
+}
+
+.iconBox {
+  display: flex;
+  gap: 3px;
+  color: #5c1919;
+}
+
+
+
+.tagGroup {
+  margin-bottom: 25px;
+}
+
+.tagTitle {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #5c1919;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.regionTag {
+  background: rgba(139, 21, 56, 0.1);
+  color: #8b1538;
+  border: 1px solid rgba(139, 21, 56, 0.2);
+}
+
+.genreTag {
+  background: rgba(212, 175, 55, 0.2);
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  color: #2c1810;
+}
+
+
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  background: #faf7f2;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+
+.descriptionBox {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+  border-left: 5px solid #8b1538;
+}
+
+.descriptionBox h2 {
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #730202;
+}
+
+.descriptionBox p {
+  line-height: 1.8;
+  color: #555;
+  font-size: 1.05rem;
+}
+
+
+
+.musicSection {
+  max-width: 1200px;
+  margin: 0 auto 60px auto;
+  padding: 40px;
+  border-radius: 20px;
+  background: linear-gradient(to bottom right, #f5ebd7, #e8d9c5);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.musicSection h2 {
+  font-family: Georgia, serif;
+  margin-bottom: 20px;
+  color: #730202;
+}
+
+.musicSection audio {
+  width: 100%;
+  margin-top: 15px;
+  accent-color: #8b1538;
+}
+
+
+
+.videoSection {
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 0 auto 80px auto;
+  padding: 50px;
+  border-radius: 20px;
+  background-image: linear-gradient(to bottom, #370511, #410404);
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.videoSection h2 {
+  font-family: Georgia, serif;
+  margin-bottom: 20px;
+  color: ivory;
+}
+
+.videoContainer {
+  aspect-ratio: 16 / 9;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  width: 900px;
+  padding: 50px 0;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.videoContainer iframe {
+  width: 700px;
+  height: 100%;
+  border: none;
+}
+
+.indicatorBlock {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.labelText {
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+}
+
+.bars {
+  display: flex;
+  gap: 4px;
+}
+
+.bar {
+  flex: 1;
+  height: 8px;
+  background-color: #ddd;
+  border-radius: 4px;
+}
+
+.active {
+  background-color: #8b1538;
+}
+
+.genderIcon {
+  color: #5c1919;
+}
+
+
+
+.addFavoriteBtn {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px 20px;
+  border-radius: 40px;
+  border: 2px solid #8b1538;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  font-size: 0.95rem;
+
+  background: linear-gradient(to bottom right, #8b1538, #6b0e2a);
+  color: white;
+
+  transition: all 0.3s ease;
+}
+
+.addFavoriteBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(139, 21, 56, 0.3);
+}
+
+.addFavoriteBtn:active {
+  transform: scale(0.97);
+}
+
+
+
+.activeFavorite {
+  background: linear-gradient(to bottom right, #d4af37, #b8952f);
+  border: 2px solid #d4af37;
+  color: #4a1515;
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+
+
+@media (max-width: 992px) {
+  .detailsContainer {
+    grid-template-columns: 1fr;
+  }
+
+  .heroOverlay h1 {
+    font-size: 2.5rem;
+  }
+
+  .descriptionBox {
+    padding: 25px;
+  }
+}
+
+.leftVideoSection{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 550px;
+}
+
+
+.rightVideoSection{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 550px;
+}

@@ -1,0 +1,137 @@
+
+
+.home-hero {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.home-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+
+.home-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(74, 21, 21, 0.85),
+    rgba(107, 40, 40, 0.75)
+  );
+}
+
+
+.home-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+
+
+.home-hero-title {
+  max-width: 600px;
+  font-family: serif;
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+  text-align: center;
+  color: ivory;
+}
+
+
+.home-hero-subtitle {
+  font-family: serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 48px;
+  color: beige;
+}
+
+.home-hero-text{
+  font-family: sans-serif;
+  font-size: 18px;
+  max-width: 730px;
+  color: rgb(244, 244, 227);
+
+}
+
+
+.home-hero-buttons {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 16px 40px;
+  border-radius: 12px;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, var(--gold-muted), var(--bronze));
+  color: var(--burgundy-deep);
+}
+
+.btn.secondary {
+  background: transparent;
+  color: var(--gold-muted);
+  border: 1px solid var(--gold-muted);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.scroll-indicator span {
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-bottom: 2px solid var(--gold-muted);
+  border-right: 2px solid var(--gold-muted);
+  transform: rotate(45deg);
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: rotate(45deg) translate(0, 0);
+  }
+  50% {
+    transform: rotate(45deg) translate(0, 8px);
+  }
+}

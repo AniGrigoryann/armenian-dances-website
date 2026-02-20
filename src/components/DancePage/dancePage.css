@@ -1,0 +1,100 @@
+.dancePageSection {
+  background: #f9f6f1;
+  padding-bottom: 80px;
+}
+
+.danceHeader {
+  padding: 80px 20px 60px;
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.danceTitle {
+  font-size: 56px;
+  font-family: "Cormorant Garamond", serif;
+  margin-bottom: 20px;
+  color: rgba(74, 14, 14, 0.85);
+}
+
+.danceSubtitle {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #8b6f47;
+  font-size: 18px;
+  line-height: 1.7;
+  font-family: "Inter", sans-serif;
+}
+
+
+.decorativeTop,
+.decorativeBottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #d4a574, transparent);
+}
+
+.bottomLine {
+  width: 120px;
+  height: 1px;
+  background: #d4a574;
+}
+
+.circle {
+  width: 8px;
+  height: 8px;
+  background: #8b6f47;
+  border-radius: 50%;
+  margin: 0 15px;
+}
+
+
+.dance-card-box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  justify-items: center; 
+  padding: 0px 50px;
+}
+
+
+@media (max-width: 1024px) {
+  .dance-card-box {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  gap: 10px;
+}
+
+.pageBtn {
+  padding: 8px 14px;
+  border: 1px solid #d4a574;
+  background: #fff;
+  color: #8b6f47;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pageBtn:hover {
+  background: #d4a574;
+  color: #fff;
+}
+
+.pageBtn.active {
+  background: #8b6f47;
+  color: #fff;
+  border-color: #8b6f47;
+}

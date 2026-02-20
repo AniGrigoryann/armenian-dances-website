@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home2Section {
+  position: relative;
+  padding: 120px 6%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+  overflow: hidden;
+  background: linear-gradient(
+    135deg,
+    var(--burgundy-start) 0%,
+    var(--burgundy-end) 100%
+  );
+  color: ivory;
+}
+
+.home2Header {
+  text-align: center;
+  max-width: 760px;
+}
+
+.decorLine {
+  width: 120px;
+  height: 1px;
+  margin: 0 auto 24px;
+  background: linear-gradient(to right, transparent, currentColor, transparent);
+  opacity: 0.4;
+}
+
+.home2Header h2 {
+  font-family: var(--font-serif);
+  font-size: 48px;
+  letter-spacing: 0.08em;
+  margin-bottom: 18px;
+  max-width: 500px;
+  text-transform: uppercase;
+}
+
+.galleryWrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.galleryScroll {
+  display: flex;
+  gap: 36px;
+  width: max-content;
+
+  animation: galleryScroll 40s linear infinite;
+}
+
+.galleryWrapper:hover .galleryScroll {
+  animation-play-state: paused;
+}
+
+@keyframes galleryScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.danceCardb {
+  width: 320px;
+  flex-shrink: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  background: linear-gradient(180deg, #ffffff, #f2ebdf);
+  box-shadow: 0 22px 45px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.danceCardb:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+}
+
+.imageWrapper {
+  height: 200px;
+  overflow: hidden;
+}
+
+.imageWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.danceCardb:hover img {
+  transform: scale(1.08);
+}
+
+.danceCardb h3 {
+  padding: 18px;
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+  letter-spacing: 0.04em;
+  color: #3a2616;
+}
+
+.seeMoreBtn {
+  padding: 16px 44px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: linear-gradient(135deg, #e8c98c, #cfa25c);
+  color: #2a1609;
+  box-shadow: 0 14px 34px rgba(207, 162, 92, 0.65);
+  border: none;
+}
+
+.seeMoreBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 46px rgba(207, 162, 92, 0.85);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .home2Header h2 {
+    font-size: 40px;
+  }
+
+  .danceCardb {
+    width: 260px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home2Section {
+    padding: 70px 5%;
+  }
+
+  .home2Header h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  .danceCardb {
+    width: 200px;
+  }
+
+  .galleryScroll {
+    gap: 24px;
+  }
+}

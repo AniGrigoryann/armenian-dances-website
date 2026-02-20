@@ -1,23 +1,29 @@
-import logo from './logo.svg';
-import './App.css';
+import { Route, Routes } from "react-router-dom";
+import "./App.css";
+import { DancePage } from "./components/DancePage/DancePage";
+import { MapPage } from "./components/MapPage/MapPage";
+import { EventsPage } from "./components/EventsPage/EventsPage";
+import { FavoritesPage } from "./components/FavoritesPage/FavoritesPage";
+import { NavigationManu } from "./components/NavigationMenu/NavigationMenu";
+import { HomeSection } from "./components/HomeSection/HomeSection";
+import { NotFound } from "./components/NotFound/NotFound";
+import { Footer } from "./components/Footer/Footer";
+import { DanceDetails } from "./components/DanceDetails/DanceDetails";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <NavigationManu />
+      <Routes>
+        <Route path="/" element={<HomeSection />} />
+        <Route path="/dances" element={<DancePage />} />
+        <Route path="/dances/:id" element={<DanceDetails />} />
+        <Route path="/map" element={<MapPage />} />
+        <Route path="/favorites" element={<FavoritesPage />} />
+        <Route path="/events" element={<EventsPage />} />
+        <Route path="*" element={<NotFound />} />
+      </Routes>
+      <Footer />
     </div>
   );
 }

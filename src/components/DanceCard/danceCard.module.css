@@ -1,0 +1,167 @@
+.danceCard {
+  width: 100%;
+  max-width: 400px;
+  height: 500px;
+  position: relative;
+  background: linear-gradient(to bottom right, #f5f1e8, #ede4d3);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s ease;
+}
+.dance-name-box {
+  height: 85px;
+}
+.dance-name-box h3 {
+  color: rgb(69, 23, 23);
+}
+
+.danceCard:hover {
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+.patternOverlay {
+  position: absolute;
+  inset: 0;
+  opacity: 0.05;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    45deg,
+    #8b4513 0px,
+    #8b4513 10px,
+    transparent 10px,
+    transparent 20px
+  );
+}
+
+
+.imageWrapper {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
+}
+
+.danceImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.6s ease;
+}
+
+.imageWrapper:hover .danceImage {
+  transform: scale(1.1);
+}
+
+.imageGradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(61, 40, 23, 0.8),
+    rgba(61, 40, 23, 0.2),
+    transparent
+  );
+}
+
+
+.cardContent {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.danceName {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #3d2817;
+  font-family: "Cinzel", serif;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  height: 50px;
+}
+
+.regionTag {
+  padding: 6px 12px;
+  background: rgba(212, 165, 116, 0.3);
+  border-radius: 20px;
+  color: #5a4a3a;
+}
+
+.genreText {
+  color: #8b6f47;
+}
+
+.indicators {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(212, 165, 116, 0.3);
+}
+
+.icon-text-box {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.indicatorBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #5a4a3a;
+}
+
+.bars {
+  display: flex;
+  gap: 4px;
+}
+
+.bar {
+  height: 6px;
+  width: 20px;
+  border-radius: 6px;
+  background: #d3d3d3;
+}
+
+.active {
+  background: #d4a574;
+}
+
+.genderIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  color: #8b6f47;
+  min-width: 28px;
+  min-height: 28px;
+}
+
+.cornerDecoration {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 60px;
+  height: 60px;
+  opacity: 0.1;
+}
+
+.cornerDecoration svg {
+  width: 100%;
+  height: 100%;
+  fill: #8b4513;
+}
+
+

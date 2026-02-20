@@ -1,0 +1,29 @@
+.favoritesPage {
+  padding: 10px 20px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: #faf7f2;
+}
+
+.favoritesPage h1 {
+  font-family: Georgia, serif;
+  color: #730202;
+  margin-bottom: 40px;
+  text-align: center;
+}
+.favoritesBox {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 0px 100px;
+}
+
+.favoritesBox p {
+    text-align: center;           
+    font-size: 18px;              
+    color: #5a4a3a;              
+    margin-top: 50px;           
+    font-family: "Cinzel", serif; 
+    font-weight: 500;             
+}
+  
