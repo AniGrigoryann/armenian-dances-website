@@ -1,6 +1,18 @@
+:root {
+  --burgundy-start: #3b0902;
+  --burgundy-end: #5a1208;
+
+  --gold-muted: #8b6f47;
+  --beige-light: #e7d6c9;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", sans-serif;
+}
+
+
 .textLogo {
   font-family: serif;
-  color: var(--gold-muted);
+  color: #8b6f47;
   text-transform: uppercase;
   letter-spacing: 0.15em;
   font-size: 20px;
@@ -10,20 +22,8 @@
   white-space: nowrap;
 }
 
-
 .textLogo:hover {
   color: #ffffff;
-}
-
-:root {
-  --burgundy-start: #3b0902;
-  --burgundy-end: #5a1208;
-
-  --gold-muted: #c9a24d;
-  --beige-light: #e7d6c9;
-
-  --font-serif: "Playfair Display", serif;
-  --font-sans: "Montserrat", sans-serif;
 }
 
 
@@ -50,7 +50,6 @@
   z-index: 1000;
 }
 
-
 .navBar img {
   height: 46px;
   width: auto;
@@ -63,7 +62,6 @@
   align-items: center;
   gap: 36px;
 }
-
 
 .navBox a {
   position: relative;
@@ -96,7 +94,6 @@
   transition: width 0.3s ease;
 }
 
-
 .navBox a:hover {
   color: #ffffff;
 }
@@ -114,6 +111,37 @@
   width: 100%;
   background-color: var(--gold-muted);
 }
+
+
+
+.profileIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+}
+
+
+.profileIcon svg {
+  font-size: 25px;
+  color: var(--beige-light);
+  transition: all 0.3s ease;
+}
+
+
+.profileIcon:hover svg {
+  transform: scale(1.2);
+  color: var(--beige-light);
+}
+
+
+.profileIcon.active svg {
+  color: var(--beige-light);
+  text-decoration: none;
+}
+
+
+
 
 @media (max-width: 900px) {
   .navBar {

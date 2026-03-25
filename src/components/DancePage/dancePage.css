@@ -1,5 +1,5 @@
 .dancePageSection {
-  background: #f9f6f1;
+  background: rgb(74, 14, 14);
   padding-bottom: 80px;
 }
 
@@ -14,7 +14,7 @@
   font-size: 56px;
   font-family: "Cormorant Garamond", serif;
   margin-bottom: 20px;
-  color: rgba(74, 14, 14, 0.85);
+  color: #8b6f47;
 }
 
 .danceSubtitle {

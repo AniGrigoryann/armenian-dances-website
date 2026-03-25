@@ -1,0 +1,99 @@
+.eventsPageSection {
+    background: rgb(74, 14, 14);
+    padding: 40px;
+  }
+  
+  .eventsHeader {
+    padding: 60px 20px 40px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .eventsTitle {
+    font-size: 48px;
+    font-family: "Cormorant Garamond", serif;
+    margin-bottom: 15px;
+    color: #8b6f47;
+  }
+  
+  .eventsSubtitle {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #8b6f47;
+    font-size: 16px;
+    line-height: 1.7;
+    font-family: "Inter", sans-serif;
+  }
+  
+  .decorativeTop,
+  .decorativeBottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  
+  .line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #d4a574, transparent);
+  }
+  
+  .bottomLine {
+    width: 120px;
+    height: 1px;
+    background: #d4a574;
+  }
+  
+  .circle {
+    width: 8px;
+    height: 8px;
+    background: #8b6f47;
+    border-radius: 50%;
+    margin: 0 15px;
+  }
+  
+  /* Քարտերի հատված */
+  .eventsCardBox {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    align-items: center;
+  }
+  .eventsCardBox {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    align-items: center; 
+  }
+  
+  .pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 10px;
+  }
+  
+  .pageBtn {
+    padding: 6px 12px;
+    border: 1px solid #d4a574;
+    background: #fff;
+    color: #8b6f47;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .pageBtn:hover {
+    background: #d4a574;
+    color: #fff;
+  }
+  
+  .pageBtn.active {
+    background: #8b6f47;
+    color: #fff;
+    border-color: #8b6f47;
+  }

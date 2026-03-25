@@ -9,53 +9,61 @@ import { IoFemaleOutline, IoMaleFemaleOutline } from "react-icons/io5";
 import { IoIosMale } from "react-icons/io";
 import styles from "./danceDetails.module.css";
 
-export const DanceDetails = () => {
+export const DanceDetails = ({ onFavoriteChange }) => {
   const { id } = useParams();
   const [dance, setDance] = useState(null);
   const [isFavorite, setIsFavorite] = useState(false);
-  const [favoriteId, setFavoriteId] = useState(null); 
+  const [favoriteId, setFavoriteId] = useState(null);
+  const [user, setUser] = useState(null);
 
   const difficultyMap = { Beginner: 1, Intermediate: 2, Advanced: 3 };
 
- 
+  useEffect(() => {
+    const storedUser = localStorage.getItem("user");
+    if (storedUser) setUser(JSON.parse(storedUser));
+  }, []);
+
   useEffect(() => {
     fetch("http://localhost:3005/dances")
       .then((res) => res.json())
       .then((data) => {
-        const foundDance = data.find((d) => d.id === parseInt(id));
+        const foundDance = data.find((d) => d.id.toString() === id);
         setDance(foundDance);
       })
       .catch((err) => console.error("Error fetching dance details:", err));
   }, [id]);
 
-
   useEffect(() => {
-    if (!dance) return;
+    if (!dance || !user) return;
 
     fetch("http://localhost:3005/favorites")
       .then((res) => res.json())
       .then((data) => {
-        const found = data.find((item) => item.danceId === dance.id);
+        const found = data.find(
+          (item) =>
+            item.danceId.toString() === dance.id.toString() &&
+            item.userId === user.id
+        );
         if (found) {
           setIsFavorite(true);
-          setFavoriteId(found.id); 
+          setFavoriteId(found.id);
         } else {
           setIsFavorite(false);
           setFavoriteId(null);
         }
       })
       .catch((err) => console.error("Error fetching favorites:", err));
-  }, [dance]);
-
+  }, [dance, user]);
 
   const handleFavorite = async () => {
-    if (!dance) return;
+    if (!dance || !user) return;
 
     if (!isFavorite) {
       const response = await fetch("http://localhost:3005/favorites", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          userId: user.id, // ✅ important!
           danceId: dance.id,
           name: dance.name,
           images: dance.images,
@@ -65,13 +73,16 @@ export const DanceDetails = () => {
       const newFavorite = await response.json();
       setIsFavorite(true);
       setFavoriteId(newFavorite.id);
+
+      if (onFavoriteChange) onFavoriteChange(newFavorite, "add");
     } else {
       await fetch(`http://localhost:3005/favorites/${favoriteId}`, {
         method: "DELETE",
       });
-
       setIsFavorite(false);
       setFavoriteId(null);
+
+      if (onFavoriteChange) onFavoriteChange({ id: favoriteId }, "remove");
     }
   };
 
@@ -142,6 +153,7 @@ export const DanceDetails = () => {
               ))}
             </div>
           </div>
+
           <div className={styles.indicatorBlock}>
             <div className={styles.iconBox}>
               <RxLightningBolt />
@@ -158,6 +170,7 @@ export const DanceDetails = () => {
               ))}
             </div>
           </div>
+
           <div className={styles.infoRow}>
             <div className={styles.iconBox}>
               <LuUsers />
@@ -167,6 +180,7 @@ export const DanceDetails = () => {
               {genderIcon[dance.gender] || <IoMaleFemaleOutline />}
             </div>
           </div>
+
           <button
             onClick={handleFavorite}
             className={`${styles.addFavoriteBtn} ${
@@ -194,7 +208,7 @@ export const DanceDetails = () => {
         <div className={styles.videoContainer}>
           {dance.tutorialVideo ? (
             <iframe
-              src={dance.tutorialVideo}
+              src={`${dance.tutorialVideo}?rel=0&modestbranding=1&controls=0&showinfo=0&disablekb=1&fs=0`}
               title="Tutorial Video"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -205,12 +219,13 @@ export const DanceDetails = () => {
           )}
         </div>
       </div>
+
       <div className={styles.videoSection}>
         <h2>Պարի բեմական կատարում</h2>
         <div className={styles.videoContainer}>
           {dance.stageVideo ? (
             <iframe
-              src={dance.stageVideo}
+              src={`${dance.stageVideo}?rel=0&modestbranding=1&controls=0&showinfo=0&disablekb=1&fs=0`}
               title="Stage Performance"
               frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -221,7 +236,6 @@ export const DanceDetails = () => {
           )}
         </div>
       </div>
-      
     </div>
   );
 };

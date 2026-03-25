@@ -69,7 +69,7 @@ export const Footer = () => {
           </div>
         </div>
       </div>
-      <div class="horizontal-line"></div>
+      <div className="horizontal-line"></div>
       <div className="bottom-footer">
         <p>© {currentYear} Armenian Folk Dances. All rights reserved.</p>
         <div className="bottom-footer-right">

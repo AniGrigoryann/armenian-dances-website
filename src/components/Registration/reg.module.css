@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.logInSection {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logBg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+}
+
+.logOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(74, 21, 21, 0.85),
+    rgba(107, 40, 40, 0.75)
+  );
+}
+.formCard {
+  position: relative;
+  z-index: 5;
+  width: 420px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #6b0f1a;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form input {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 2px solid rgba(212, 175, 55, 0.3);
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.form input:focus {
+  border-color: #6b0f1a;
+  box-shadow: 0 0 8px rgba(107, 15, 26, 0.3);
+}
+
+.submitBtn {
+  margin-top: 10px;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6b0f1a, #8b1538);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submitBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.loginText {
+  text-align: center;
+  margin-top: 20px;
+  color: #444;
+}
+
+.loginText span {
+  color: #6b0f1a;
+  font-weight: bold;
+  cursor: pointer;
+}
+.errorMsg {
+    color: #b91c1c;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+  }
+  
+  .successMsg {
+    color: #15803d;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+  }

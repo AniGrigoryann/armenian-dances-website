@@ -1,0 +1,44 @@
+.section {
+  margin-top: 32px;
+}
+
+.title {
+  color: #6b0f1a;
+  font-family: Georgia, serif;
+  margin-bottom: 16px;
+}
+
+.line {
+  height: 4px;
+  width: 80px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #6b0f1a, #d4af37);
+  margin-bottom: 24px;
+}
+
+.grid {
+  display: grid;
+  gap: 24px;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.empty {
+  text-align: center;
+  padding: 60px;
+  background: white;
+  border-radius: 20px;
+  border: 2px dashed #ccc;
+  color: gray;
+  font-style: italic;
+}

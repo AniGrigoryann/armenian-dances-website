@@ -1,7 +1,7 @@
 {
   "dances": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Ալաշկերտի երեք ոտք (Սաքամա)",
       "region": "Ալաշկերտ",
       "genre": "Հարսանեկան",
@@ -16,7 +16,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/qQpHtjVk8vo?si=5uM9ZmTqCE9kZOhc"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Աստվածածնա պար (Յայլի)",
       "region": "Կարին, Ջավախք",
       "genre": "Ուխտագնացության",
@@ -31,7 +31,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/WlvparB8jnQ?si=5pQBTMD7zwZopOKU"
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Բուլուլ",
       "region": "Կարին, Ջավախք",
       "genre": "Աշխատանքային",
@@ -46,7 +46,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/8TsVgZAU4VQ?si=pOLDGwtIgw-1OnMG"
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Գորանի",
       "region": "Տարոն, Մուշ, Սասուն, Ալաշկերտ",
       "genre": "Ծիսական, Սգո",
@@ -61,7 +61,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/9Ez-sdUKk0M?si=jelqiEYD3iFettDM"
     },
     {
-      "id": 5,
+      "id": "5",
       "name": "Գյոնդ (Գյովընդ)",
       "region": "Հայկական Լեռնաշխարհ",
       "genre": "Հարսանեկան",
@@ -76,7 +76,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/c3EyaoN_N9k?si=jhBWp_KBNeDSdRQR"
     },
     {
-      "id": 6,
+      "id": "6",
       "name": "Երեք ոտք",
       "region": "Ջավախք",
       "genre": "Ծիսական, Չարխափան",
@@ -91,7 +91,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/5NCEtnD3J8E?si=tylDM3OiYr6y6ojT"
     },
     {
-      "id": 7,
+      "id": "7",
       "name": "Էջմիածին",
       "region": "Կարին, Ջավախք",
       "genre": "Պաշտամունքային",
@@ -106,7 +106,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/AbhykKO_HbQ?si=uXnEDpeh5P0ihA7V"
     },
     {
-      "id": 8,
+      "id": "8",
       "name": "Թագավորի (Գյովնդ Թագավորի)",
       "region": "Ջավախք",
       "genre": "Հարսանեկան",
@@ -121,7 +121,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/mN-ztXy3pJ8?si=byaOK0Y7FrlI9pNm"
     },
     {
-      "id": 9,
+      "id": "9",
       "name": "Թամզարա",
       "region": "Բալու, Ալաշկերտ, Արաբկիր, Խարբերդ, Մալաթիա, Երզնկա, Սասուն",
       "genre": "Չարխափան, Հարսանեկան",
@@ -136,7 +136,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/pQ7DIrWsfUc?si=B9bO9xJ1mJ7-kySB"
     },
     {
-      "id": 10,
+      "id": "10",
       "name": "Թամուր Աղա",
       "region": "Ալաշկերտ",
       "genre": "Ոգեկոչման",
@@ -151,7 +151,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/N3T_5t6v9zE?si=CKNrUt4cg-yVsB-r"
     },
     {
-      "id": 11,
+      "id": "11",
       "name": "Թարս Պար",
       "region": "Սարիղամիշ",
       "genre": "Չարխափան,Թարս",
@@ -166,7 +166,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/gbmCC4gLkGw?si=k3gIIuY7j_ynjQse"
     },
     {
-      "id": 12,
+      "id": "12",
       "name": "Ինը ոտք",
       "region": "Տարոն,Մուշ, Սասուն",
       "genre": "Տոնական",
@@ -181,7 +181,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/CsCI0InrREQ?si=9pQQ7Czz75RFAJVC"
     },
     {
-      "id": 13,
+      "id": "13",
       "name": "Իշխանաց Պար(Շեյխանե)",
       "region": "Պարսկահայք, Շաատախ, Հայոց Ձոր",
       "genre": "Ոգեկոչման",
@@ -196,7 +196,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/viwvp3lekb4?si=xPbfDqlN3GlPma44"
     },
     {
-      "id": 14,
+      "id": "14",
       "name": "Լաչին",
       "region": "Ալաշկերտ, Տարոն, Վասպուրական, Մուշ, Սասուն",
       "genre": "Համայնքային",
@@ -211,7 +211,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/yHwrT928ghM?si=frJIwnQlnPrpw2P4"
     },
     {
-      "id": 15,
+      "id": "15",
       "name": "Լուտկի",
       "region": "Վասպուրական",
       "genre": "Ծիսական,Տոնական",
@@ -226,7 +226,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/rKrL34_1aPQ?si=X40N3XKiiQ0viaGt"
     },
     {
-      "id": 16,
+      "id": "16",
       "name": "Լորկե",
       "region": "Մուսալեռ, Շատախ, Սարիղամիշ, Վան ",
       "genre": "Հարսանեկան",
@@ -241,7 +241,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/ifJwm4WGFEw?si=acExnDiXQxsWR2X9"
     },
     {
-      "id": 17,
+      "id": "17",
       "name": "Խըմ Խըմա",
       "region": "Վասպուրական",
       "genre": "Տոնական",
@@ -256,7 +256,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/PsKkxshAi2E?si=VEGaophFyKi_ILX9"
     },
     {
-      "id": 18,
+      "id": "18",
       "name": "Խոշ բիլազիգ",
       "region": "Կարին",
       "genre": "Աշխատանքային",
@@ -271,7 +271,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/jS9fKuZ1hdQ?si=-26oACuD5RT-naJI"
     },
     {
-      "id": 19,
+      "id": "19",
       "name": "Ծաղկաձորի",
       "region": "Վասպուրական",
       "genre": "Տոնական",
@@ -286,7 +286,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/XQ-30Ef0vLw?si=jNAeV08bu-aliELu"
     },
     {
-      "id": 20,
+      "id": "20",
       "name": "Համշենի Թոփալ",
       "region": "Համշեն",
       "genre": "Հարսանեկան",
@@ -301,7 +301,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/B-bll8zJ89Y?si=o5AbMsdmtEC6Lx_f"
     },
     {
-      "id": 21,
+      "id": "21",
       "name": "Համշենի Ծափիկ",
       "region": "Համշեն",
       "genre": "Չարխափան",
@@ -316,7 +316,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/IfV366m0O2Y?si=Z1P1tueu_ytHLUVg"
     },
     {
-      "id": 22,
+      "id": "22",
       "name": "Ճոճք",
       "region": "Կարին,Ջավախք",
       "genre": "Հարսանեկան",
@@ -331,7 +331,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/TaEbXsDzs-4?si=eL7zSV-8QsXS1yPw"
     },
     {
-      "id": 23,
+      "id": "23",
       "name": "Մածուն եմ դրել վըր դարուն",
       "region": "Վասպուրկան",
       "genre": "Աշխատանքային,ծիսական",
@@ -346,7 +346,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/JmR39w7C01c?si=juw81kJAWg5nbunr"
     },
     {
-      "id": 24,
+      "id": "24",
       "name": "Մշո Խըռ",
       "region": "Տարոն,Մուշ,Սասուն",
       "genre": "Պաշտամունքային,Ռազմական",
@@ -361,7 +361,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/0JSYptVFurg?si=Y6lTa6GWj2wYq-j_"
     },
     {
-      "id": 25,
+      "id": "25",
       "name": "Յարխուշտա",
       "region": "Տարոն,Մուշ,Սասուն",
       "genre": "Ռազմական",
@@ -376,7 +376,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/oNK4LaP2zug?si=ZgKS30gukuL-ZPPj"
     },
     {
-      "id": 26,
+      "id": "26",
       "name": "Նարե",
       "region": "Վասպուրական,Սասուն",
       "genre": "Պաշտամունքային,Տոնական",
@@ -391,7 +391,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/PFJPKQm6geA?si=jqv5wCzvNmm_0VHv"
     },
     {
-      "id": 27,
+      "id": "27",
       "name": "Շավալի",
       "region": "Կարնո, Ջավախք",
       "genre": "Հարսանեկան",
@@ -406,7 +406,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/czRavzhmq-A?si=Ounp2XTPDC51MQp4"
     },
     {
-      "id": 28,
+      "id": "28",
       "name": "Շատախի ռազմապար",
       "region": "Վասպուրական,Շատախ",
       "genre": "Ռազմական",
@@ -421,7 +421,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/mw8XVkqKOzk?si=pdZb_C5N1c1Kf235"
     },
     {
-      "id": 29,
+      "id": "29",
       "name": "Շարանի",
       "region": "Ալաշկերտ",
       "genre": "Ռազմական",
@@ -436,7 +436,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/sWHqsxA5O6U?si=GfodBj22exF51uvk"
     },
     {
-      "id": 30,
+      "id": "30",
       "name": "Շորոր(Կոմիտասի)",
       "region": "Ապարան",
       "genre": "Պաշտամունքային,Հարսանեկան,Հիշատակի,Թարս",
@@ -451,7 +451,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/yT15XNB2jK0?si=0yyK4VtO8yGjLP4G"
     },
     {
-      "id": 31,
+      "id": "31",
       "name": "Պոզարե",
       "region": "Սասուն",
       "genre": "Պաշտամունքային,Ռազմական",
@@ -466,7 +466,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/vinOTeIeQto?si=mtn2z4DF4R87j5NQ"
     },
     {
-      "id": 32,
+      "id": "32",
       "name": "Ռոստամ Բազի(Քաջաց խաղ)",
       "region": "Պարսկահայք",
       "genre": "Ռազմական",
@@ -481,7 +481,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/tHxV13PwVbM?si=R4hvk8n5ODV6I2hj"
     },
     {
-      "id": 33,
+      "id": "33",
       "name": "Սրապար",
       "region": "Հարսանեկան",
       "genre": "Ոգեկոչման",
@@ -496,7 +496,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/G2NqYAkLTR8?si=MkHQyXgoEXpz56Rt"
     },
     {
-      "id": 34,
+      "id": "34",
       "name": "Վանա Ձկնորս",
       "region": "Խորգոմ",
       "genre": "Աշխատանքային",
@@ -511,7 +511,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/op8VDWnlndY?si=idK0bzJiXqDU5O5k"
     },
     {
-      "id": 35,
+      "id": "35",
       "name": "Վեր Վերի",
       "region": "Հայկական Լեռնաշխարհ",
       "genre": "Պաշտամունքային,Տոնական",
@@ -526,7 +526,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/Tk2sYAY8j_c?si=OIoeNJzHEWMEWaYg"
     },
     {
-      "id": 36,
+      "id": "36",
       "name": "Տալտալա",
       "region": "Վասպուրական",
       "genre": "Աշխատանքային",
@@ -541,7 +541,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/e19UGS-nVN4?si=JRMDNQTeXn6LPJEW"
     },
     {
-      "id": 37,
+      "id": "37",
       "name": "Տասներկու ոտք",
       "region": "Վասպուրական",
       "genre": "Աշխատանքային, ծիսական",
@@ -556,7 +556,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/RnikcJ25w8s?si=T6Bh2oVyPkydZlKq"
     },
     {
-      "id": 38,
+      "id": "38",
       "name": "Փափուռի",
       "region": "Տարոն, Սասուն, Մուշ,Վասպուրական",
       "genre": "Չարխափան,տոնական",
@@ -571,7 +571,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/ok2_eVsEhSk?si=tbMcFk-J_yA5IYIn"
     },
     {
-      "id": 39,
+      "id": "39",
       "name": "Քերծի",
       "region": "Վասպուրական",
       "genre": "Որսորդական,Ռազմական",
@@ -586,7 +586,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/FonsbKV4jVI?si=jLVZZHG6eX_Hg6hj"
     },
     {
-      "id": 40,
+      "id": "40",
       "name": "Քոչարի Ալաշկերտի",
       "region": "Ալաշկերտ",
       "genre": "Պաշտամունքային,ռազմական",
@@ -601,7 +601,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/9Ez0-if_5tI?si=KS7U4TdL8q7LkG72"
     },
     {
-      "id": 41,
+      "id": "41",
       "name": "Քոչարի Կարնո",
       "region": "Կարին",
       "genre": "Պաշտամունքային,ռազմական",
@@ -616,7 +616,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/sJFvtoTJba0?si=IGgnyc7cK-kVrp8q"
     },
     {
-      "id": 42,
+      "id": "42",
       "name": "Քոչարի Սղերդի",
       "region": "Սղերդ",
       "genre": "Պաշտամունքային,ռազմական",
@@ -631,7 +631,7 @@
       "tutorialVideo": "https://www.youtube.com/embed/WT1xGPJAzA4?si=mQVV4zeN3pHSgSei"
     },
     {
-      "id": 43,
+      "id": "43",
       "name": "Ֆնջան",
       "region": "Կարին, Ջավախք",
       "genre": "Տոնական",
@@ -646,18 +646,169 @@
       "tutorialVideo": "https://www.youtube.com/embed/rozxXcUUNqw?si=qH6cOFiEx2Aij5-H"
     }
   ],
-  "favorites": [
+  "events": [
     {
-      "id": "602a",
-      "danceId": 6,
-      "name": "Երեք ոտք",
-      "images": "/dancesImages/ereqVotq.jpg"
+      "id": "1",
+      "name": "Տրնդեզ",
+      "date": "13-02-2026",
+      "time": "17:30",
+      "location": "Երևան",
+      "organizer": "Ծովակ",
+      "payment": "Մուտքն ազատ է"
     },
     {
-      "id": "683c",
-      "danceId": 9,
-      "name": "Թամզարա",
-      "images": "/dancesImages/tamzara.jpg"
+      "id": "2",
+      "name": "Հայկական ազգագրական երգն ու պարը",
+      "date": "3-03-2026",
+      "time": "19:00",
+      "location": "Երևան, «Առնո աբաջանյան» համերգասրահ",
+      "organizer": "Ակունք",
+      "payment": "3000-9000",
+      "ticket": "+37455526477"
+    },
+    {
+      "id": "3",
+      "name": "Մեր Պարերը և մենք",
+      "date": "28-02-2026",
+      "time": "19:00-22:00",
+      "location": "Երևան, Նարեկացի արվեստի միություն",
+      "organizer": "Կարին",
+      "payment": "Մուտքն ազատ է"
+    },
+    {
+      "id": "4",
+      "name": "Վարպետաց դաս",
+      "date": "22-02-2026",
+      "time": "16:30",
+      "location": "Մոսկվա",
+      "organizer": "Նժդեհ",
+      "payment": "Մուտքն ազատ է"
+    },
+    {
+      "id": "5",
+      "name": "Կարոտ Մկրտչյան| Ջամբազի արծիվը",
+      "date": "21-02-2026",
+      "time": "13:00",
+      "location": "գյուղ Պռոշյան",
+      "organizer": "Մասունք",
+      "payment": "Մուտքն ազատ է"
+    },
+    {
+      "id": "6",
+      "name": "Արի Հզոր Պարի",
+      "date": "07-03-2026",
+      "time": "17:00",
+      "location": "Երևան, Անգլիական այգի",
+      "organizer": "Կարին",
+      "payment": "Մուտքն ազատ է"
+    },
+    {
+      "id": "7",
+      "name": "Մեր Պարերը և մենք",
+      "date": "07-03-2026",
+      "time": "18:00-21:00",
+      "location": "Հրազդան, 14-րդ դպրոց",
+      "organizer": "Հարք",
+      "payment": "Մուտքն ազատ է"
+    },
+    {
+      "id": "8",
+      "name": "Պարեր Զվարթնոցում",
+      "date": "08-03-2026",
+      "time": "15:30",
+      "location": "Երևան, Զվարթնոց օդանավակայան",
+      "organizer": "Կարին",
+      "payment": "Մուտքն ազատ է"
+    }
+  ],
+  "favorites": [
+    {
+      "id": "9417",
+      "danceId": "1",
+      "name": "Ալաշկերտի երեք ոտք (Սաքամա)",
+      "images": "/dancesImages/alashkertiEreqVotq.jpeg"
+    },
+    {
+      "id": "cfc4",
+      "userId": "b814",
+      "danceId": "8",
+      "name": "Թագավորի (Գյովնդ Թագավորի)",
+      "images": "/dancesImages/tagvoriGyovnd.jpeg"
+    },
+    {
+      "id": "65ad",
+      "userId": "b814",
+      "danceId": "3",
+      "name": "Բուլուլ",
+      "images": "/dancesImages/bulul.jpg"
+    },
+    {
+      "id": "066f",
+      "userId": "b814",
+      "danceId": "4",
+      "name": "Գորանի",
+      "images": "/dancesImages/gorani.png"
+    }
+  ],
+  "favevents": [],
+  "users": [
+    {
+      "id": "a933",
+      "name": "Անի",
+      "surname": "Գրիգորյան",
+      "email": "ani.grig@mail.ru",
+      "password": "12345"
+    },
+    {
+      "id": "4970",
+      "name": "Հայկ",
+      "surname": "Գրիգորյան",
+      "email": "hayk.grigoryan@mail.ru",
+      "password": "2345"
+    },
+    {
+      "id": "216a",
+      "name": "Սոնա",
+      "surname": "Ուզունյան",
+      "email": "sona.uz@mail.ru",
+      "password": "231"
+    },
+    {
+      "id": "0102",
+      "name": "s",
+      "surname": "s",
+      "email": "s@s.s",
+      "password": "1"
+    },
+    {
+      "id": "1bc5",
+      "name": "e",
+      "surname": "e",
+      "email": "e@mail.ru",
+      "password": "3"
+    },
+    {
+      "id": "8ff1",
+      "name": "կ",
+      "surname": "կ",
+      "email": "k@m.ru",
+      "password": "45"
+    },
+    {
+      "id": "f726",
+      "name": "մանե",
+      "surname": "mirzoyan",
+      "email": "amirs@mail.ru",
+      "password": "12",
+      "about": "գծխհգծխգհծ,խձւծաւխւԻՎ.ԻԼխվ.ի"
+    },
+    {
+      "id": "b814",
+      "name": "Աննա",
+      "surname": "Arzumanyan",
+      "email": "maonika.arzumanyan@mail.ru",
+      "password": "1234",
+      "about": ""
     }
   ]
 }
